@@ -1,0 +1,12 @@
+# Signing material must never be committed or uploaded.
+signing/
+keystore.properties
+*.jks
+*.keystore
+
+# Build outputs
+.gradle/
+build/
+app/build/
+local.properties
+dist/*.apk

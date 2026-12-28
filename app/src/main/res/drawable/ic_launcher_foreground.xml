@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AZ identity: two key caps carrying the letters A and Z, over a spacebar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- left key cap -->
+    <path
+        android:pathData="M25,31 h18 a7,7 0 0 1 7,7 v17 a7,7 0 0 1 -7,7 h-18 a7,7 0 0 1 -7,-7 v-17 a7,7 0 0 1 7,-7 z"
+        android:fillColor="#24FFFFFF"
+        android:strokeColor="#8CFFFFFF"
+        android:strokeWidth="1.6" />
+    <!-- right key cap -->
+    <path
+        android:pathData="M65,31 h18 a7,7 0 0 1 7,7 v17 a7,7 0 0 1 -7,7 h-18 a7,7 0 0 1 -7,-7 v-17 a7,7 0 0 1 7,-7 z"
+        android:fillColor="#24FFFFFF"
+        android:strokeColor="#8CFFFFFF"
+        android:strokeWidth="1.6" />
+
+    <!-- letter A -->
+    <path
+        android:pathData="M27,54 L34,39 L41,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M30.2,48.6 L37.8,48.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- letter Z -->
+    <path
+        android:pathData="M67.5,39.5 L80.5,39.5 L67.5,53.5 L80.5,53.5"
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- spacebar -->
+    <path
+        android:pathData="M35,69 h38 a5,5 0 0 1 5,5 v1 a5,5 0 0 1 -5,5 h-38 a5,5 0 0 1 -5,-5 v-1 a5,5 0 0 1 5,-5 z"
+        android:fillColor="#38FFFFFF" />
+    <!-- accent dot on spacebar -->
+    <path
+        android:pathData="M54,71.6 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0"
+        android:fillColor="#FBBF24" />
+</vector>
